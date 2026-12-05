@@ -2,7 +2,7 @@
 
 # Olá, eu sou o Natã Pires 👋
 
-**Desenvolvedor Back-end em formação · C# / .NET · Especialista em TOTVS Protheus**
+**Técnico de Implantação TOTVS Protheus · Em transição para Engenharia de Software (Back-end C# / .NET)**
 
 Transformo problemas de negócio em soluções de software limpas, escaláveis e fáceis de manter.
 
