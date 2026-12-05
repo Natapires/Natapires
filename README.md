@@ -4,7 +4,7 @@
 
 **Técnico de Implantação TOTVS Protheus · Em transição para Engenharia de Software (Back-end C# / .NET)**
 
-Transformo problemas de negócio em soluções de software limpas, escaláveis e fáceis de manter.
+Busco transformar problemas de negócio em soluções de software limpas, escaláveis e fáceis de manter.
 
 <a href="https://www.linkedin.com/in/natapiresferreira/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="mailto:pires.nata1998@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
@@ -48,13 +48,12 @@ Atuo como **Técnico de Implantação Protheus (TOTVS)**, cuidando de implantaç
 
 ---
 
-## 🚀 Projetos em destaque
+## 🚀 Projetos
 
 | Projeto | Descrição | Tecnologias |
 |---|---|---|
 | [**CashFlow**](https://github.com/Natapires/CashFlow) | API de gerenciamento de despesas pessoais com DDD, testes unitários e relatórios em PDF/Excel | C#, .NET 8, MySQL |
 | [**Booksystem**](https://github.com/Natapires/Booksystem) | Sistema de agendamento para barbearia | TypeScript |
-| [**Dev-Advpl**](https://github.com/Natapires/Dev-Advpl) | Gerenciador de tarefas, acessos e chamados de suporte | AdvPL |
 | [**Pipeline-ETL-DIO**](https://github.com/Natapires/Pipeline-ETL-DIO) | Pipeline ETL com Python | Python |
 | [**TodoList**](https://github.com/Natapires/TodoList) | API de tarefas com arquitetura em camadas | C#, .NET |
 | [**Plann.er**](https://github.com/Natapires/Plann.er) | API de roteiros de viagem | C#, ASP.NET Core |
