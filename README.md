@@ -1,130 +1,97 @@
-# Olá, eu sou o Natã Pires! 👋
+<div align="center">
 
-Sou um profissional de tecnologia apaixonado por desenvolvimento de software, arquitetura de sistemas e pela construção de soluções que transformam problemas de negócio em tecnologia.
+# Olá, eu sou o Natã Pires 👋
 
-Atualmente atuo como Técnico de Implantação Protheus (TOTVS), trabalhando com implantação, administração e sustentação de ambientes ERP, gerenciamento de infraestrutura no TOTVS Cloud (TCloud), configurações do sistema e suporte a integrações entre aplicações.
+**Desenvolvedor Back-end em formação · C# / .NET · Especialista em TOTVS Protheus**
 
-Também participo de atividades relacionadas ao desenvolvimento, incluindo compilação de RDMakes, atualização de fontes ADVPL e validação de APIs REST utilizando Postman.
+Transformo problemas de negócio em soluções de software limpas, escaláveis e fáceis de manter.
 
-Minha experiência com sistemas corporativos me proporciona uma visão prática sobre o funcionamento de aplicações, infraestrutura, integrações e necessidades de negócio.
+<a href="https://www.linkedin.com/in/natapiresferreira/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:pires.nata1998@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 
-Meu objetivo profissional é construir minha carreira como Engenheiro de Software, com foco em desenvolvimento Back-end, arquitetura de software e construção de aplicações escaláveis, eficientes e de fácil manutenção.
+</div>
 
 ---
 
-## 🚀 Em constante evolução
+## 👨‍💻 Sobre mim
 
-Minha jornada é voltada para Engenharia de Software, buscando aprofundar conhecimentos em desenvolvimento back-end, arquitetura de software e computação em nuvem.
+Atuo como **Técnico de Implantação Protheus (TOTVS)**, cuidando de implantação, administração e sustentação de ambientes ERP e de integrações entre aplicações. Essa vivência com sistemas corporativos me deu uma visão prática de infraestrutura, integração e das necessidades reais do negócio.
 
-Atualmente estou estudando e desenvolvendo projetos envolvendo:
+🎯 **Meu objetivo:** me tornar Engenheiro de Software com foco em **back-end**, **arquitetura de software** e aplicações escaláveis.
 
-* Desenvolvimento Back-End com **C# e .NET**
-* Desenvolvimento AdvPL
-* Desenvolvimento de APIs REST
-* Arquitetura de Software
-* Banco de Dados SQL
-* Python para automação e desenvolvimento
-* Cloud Computing com AWS
-
-Acredito que escrever código vai muito além de fazer uma aplicação funcionar. Gosto de entender como construir soluções limpas, escaláveis e de fácil manutenção.
+🌱 **Estudando agora:** C# e .NET · Arquitetura de Software · AdvPL · Python · AWS
 
 ---
 
 ## 💼 Experiência
 
-### Técnico de Implantação Protheus (TOTVS)
+**Técnico de Implantação Protheus · TOTVS**
 
-Atuação na implantação, administração e sustentação do ERP TOTVS Protheus, com foco no gerenciamento de ambientes, configurações do sistema e apoio às integrações com aplicações externas.
-
-**Principais responsabilidades:**
-
-- Implantação, parametrização e suporte ao ERP TOTVS Protheus.
-- Gerenciamento de ambientes no TOTVS TCloud, abrangendo Desenvolvimento, Qualidade e Produção.
-- Apoio em atividades de desenvolvimento, incluindo compilação de RDMakes e atualização e disponibilização de fontes desenvolvidos em ADVPL.
-- Administração e configuração do ambiente por meio do Configurador Protheus (SIGACFG).
-- Suporte às integrações entre soluções TOTVS e sistemas externos utilizando plataformas iPaaS.
-- Levantamento de requisitos, análise de regras de negócio e resolução de demandas técnicas e operacionais.
-
-Minha atuação combina conhecimento funcional do ERP com atividades técnicas de gerenciamento de ambientes e integração de sistemas, contribuindo para a estabilidade operacional e o funcionamento dos processos corporativos.
-
----
-
-## 📚 Formação
-
-🎓 Análise e Desenvolvimento de Sistemas
-
----
-
-## 📜 Certificações
-
-☁️ AWS Certified Cloud Practitioner
-
-🎓 Bootcamp .NET Developer
+- Implantação, parametrização e suporte ao ERP TOTVS Protheus
+- Gestão de ambientes no TOTVS Cloud (TCloud): Desenvolvimento, Qualidade e Produção
+- Compilação de RDMakes e disponibilização de fontes AdvPL
+- Administração do ambiente via Configurador (SIGACFG)
+- Suporte a integrações com sistemas externos via iPaaS e validação de APIs REST com Postman
+- Levantamento de requisitos e análise de regras de negócio
 
 ---
 
 ## 🛠️ Tecnologias
 
-### Linguagens
-
-`C#` `Python` `SQL` `AdvPL`
-
-### Backend
-
-`.NET`
-`ASP.NET Core`
-`REST APIs`
-
-### Banco de Dados
-
-`PostgreSQL`
-`SQL Server`
-`MySQL`
-
-### Cloud & Ferramentas
-
-`Totvs Tcloud`
-`AWS`
-`GCP`
-`Git`
-`GitHub`
-
-### ERP
-
-`TOTVS Protheus`
+| Área | Stack |
+|---|---|
+| **Linguagens** | ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=databricks&logoColor=white) ![AdvPL](https://img.shields.io/badge/AdvPL-005EB8?style=flat-square) |
+| **Back-end** | ![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![REST](https://img.shields.io/badge/REST_APIs-009688?style=flat-square) |
+| **Bancos de dados** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) |
+| **Cloud & ferramentas** | ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white) ![GCP](https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=googlecloud&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white) |
+| **ERP** | ![TOTVS Protheus](https://img.shields.io/badge/TOTVS_Protheus-00A1E0?style=flat-square) ![TCloud](https://img.shields.io/badge/TOTVS_TCloud-00A1E0?style=flat-square) |
 
 ---
 
-## 📈 Atualmente estudando
+## 🚀 Projetos em destaque
 
-* Arquitetura de Software
-* Linguagem AdvPL
-* C#, .NET
-* Python
+| Projeto | Descrição | Tecnologias |
+|---|---|---|
+| [**CashFlow**](https://github.com/Natapires/CashFlow) | API de gerenciamento de despesas pessoais com DDD, testes unitários e relatórios em PDF/Excel | C#, .NET 8, MySQL |
+| [**Booksystem**](https://github.com/Natapires/Booksystem) | Sistema de agendamento para barbearia | TypeScript |
+| [**Dev-Advpl**](https://github.com/Natapires/Dev-Advpl) | Gerenciador de tarefas, acessos e chamados de suporte | AdvPL |
+| [**Pipeline-ETL-DIO**](https://github.com/Natapires/Pipeline-ETL-DIO) | Pipeline ETL com Python | Python |
+| [**TodoList**](https://github.com/Natapires/TodoList) | API de tarefas com arquitetura em camadas | C#, .NET |
+| [**Plann.er**](https://github.com/Natapires/Plann.er) | API de roteiros de viagem | C#, ASP.NET Core |
+| [**gerenciamento_acesso**](https://github.com/Natapires/gerenciamento_acesso) | Aplicação full stack de gestão de clientes com CRUD | JavaScript |
+| [**new.portfolio**](https://github.com/Natapires/new.portfolio) | Meu portfólio atualizado | Astro |
 
----
-
-## ⚽ Além da tecnologia
-
-Quando não estou estudando ou programando, gosto de:
-
-* 🏟️ Assistir futebol e acompanhar meu time.
-* 📚 Ler sobre tecnologia e desenvolvimento.
-* 📈 Estudar investimentos e mercado financeiro.
-* ☕ Tomar um bom café enquanto desenvolvo novos projetos.
+➡️ Veja todos em [github.com/Natapires?tab=repositories](https://github.com/Natapires?tab=repositories)
 
 ---
 
-## 📫 Vamos nos conectar?
+## 🎓 Formação e certificações
 
-Estou sempre aberto para conversar sobre desenvolvimento de software, arquitetura, cloud e tecnologia.
+- 🎓 Análise e Desenvolvimento de Sistemas
+- ☁️ **AWS Certified Cloud Practitioner**
+- 🏅 Bootcamp .NET Developer
 
-<p>
-<a href="https://www.linkedin.com/in/natapiresferreira/">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+---
 
-<a href="mailto:pires.nata1998@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-</p>
+## 📊 GitHub stats
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Natapires&show_icons=true&hide_border=true&theme=transparent" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Natapires&layout=compact&hide_border=true&theme=transparent" />
+
+</div>
+
+---
+
+## ⚽ Fora do código
+
+🏟️ Futebol · 📚 Leitura sobre tecnologia · 📈 Mercado financeiro · ☕ Café
+
+---
+
+<div align="center">
+
+💬 **Vamos conversar sobre desenvolvimento, arquitetura, cloud e tecnologia!**
+
+</div>
