@@ -77,8 +77,8 @@ Atuo como **Técnico de Implantação Protheus (TOTVS)**, cuidando de implantaç
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Natapires&show_icons=true&hide_border=true&theme=transparent" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Natapires&layout=compact&hide_border=true&theme=transparent" />
+<img height="170" src="https://github-readme-stats-fast.vercel.app/api?username=Natapires&show_icons=true&hide_border=true&theme=transparent" />
+<img height="170" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Natapires&layout=compact&hide_border=true&theme=transparent" />
 
 </div>
 
