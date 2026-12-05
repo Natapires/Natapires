@@ -56,6 +56,7 @@ Atuo como **Técnico de Implantação Protheus (TOTVS)**, cuidando de implantaç
 | [**Booksystem**](https://github.com/Natapires/Booksystem) | Sistema de agendamento para barbearia | TypeScript |
 | [**Pipeline-ETL-DIO**](https://github.com/Natapires/Pipeline-ETL-DIO) | Pipeline ETL com Python | Python |
 | [**TodoList**](https://github.com/Natapires/TodoList) | API de tarefas com arquitetura em camadas | C#, .NET |
+| [**ProductClientHub**](https://github.com/Natapires/ProductClientHub) | API de controle de clientes e produtos, associando um cliente a vários produtos | C#, .NET |
 | [**Plann.er**](https://github.com/Natapires/Plann.er) | API de roteiros de viagem | C#, ASP.NET Core |
 | [**gerenciamento_acesso**](https://github.com/Natapires/gerenciamento_acesso) | Aplicação full stack de gestão de clientes com CRUD | JavaScript |
 | [**new.portfolio**](https://github.com/Natapires/new.portfolio) | Meu portfólio atualizado | Astro |
